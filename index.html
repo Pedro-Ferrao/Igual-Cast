@@ -3,187 +3,313 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>IgualCast - Reflexões e Ações</title>
-    <meta name="description" content="Projeto IgualCast: promovendo igualdade de gênero através de podcasts, campanhas educativas e acolhimento." />
-
-    <link rel="stylesheet" href="reset.css" />
+    <title>IgualCast — Reflexões e Ações pela Igualdade de Gênero</title>
+    <meta name="description" content="IgualCast: promovendo igualdade de gênero através de podcasts, campanhas e acolhimento." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css" />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
 </head>
 <body>
-    <header>
-        <div class="top-bar"></div>
-        <div class="header-content">
-            <div class="header-logo-and-nav">
-                <div class="logo-container" data-aos="fade-down">
-                    <a href="#inicio">
-                        <img src="logo.png" alt="Logotipo do projeto IgualCast com uma borboleta" class="logo" width="150" height="auto" />
-                    </a>
-                </div>
-                
-                <button class="menu-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                    <span class="hamburger-line"></span>
-                </button>
-                
-                <nav class="nav-menu" aria-label="Navegação principal" data-aos="fade-down">
-                    <ul>
-                        <li><a href="#inicio" class="nav-link">Início</a></li>
-                        <li><a href="#oque-fazemos" class="nav-link">O que fazemos</a></li>
-                        <li><a href="#quem-somos" class="nav-link">Quem somos</a></li>
-                        <li><a href="#campanhas" class="nav-link">Campanhas</a></li>
-                    </ul>
-                </nav>
-            </div>
 
-            <div class="hero" id="inicio">
-                <h1 class="logo_escrita" data-aos="zoom-in">Igual Cast</h1>
-                <p class="slogan" data-aos="fade-up">Reflexões e Ações pela Igualdade de Gênero</p>
-                <a
-                    href="https://podcast-pearl-theta.vercel.app/"
-                    class="btn-podcast"
-                    data-aos="fade-up"
-                    data-aos-delay="500"
-                >
-                    Ouça nossos Podcasts
-                </a>
+    <!-- NAV -->
+    <nav class="nav" id="nav">
+        <a href="#inicio" class="nav-logo">
+            <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <ellipse cx="10" cy="12" rx="8" ry="5" fill="currentColor" opacity="0.35" transform="rotate(-20 10 12)"/>
+                <ellipse cx="18" cy="12" rx="8" ry="5" fill="currentColor" opacity="0.35" transform="rotate(20 18 12)"/>
+                <ellipse cx="9" cy="17" rx="6" ry="4" fill="currentColor" opacity="0.5" transform="rotate(15 9 17)"/>
+                <ellipse cx="19" cy="17" rx="6" ry="4" fill="currentColor" opacity="0.5" transform="rotate(-15 19 17)"/>
+                <circle cx="14" cy="14" r="2" fill="currentColor"/>
+                <rect x="13.2" y="5" width="1.6" height="5" rx="0.8" fill="currentColor"/>
+                <rect x="13.2" y="18" width="1.6" height="5" rx="0.8" fill="currentColor"/>
+            </svg>
+            <span>IgualCast</span>
+        </a>
+        <button class="nav-hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio" class="nav-link">Início</a></li>
+            <li><a href="#missao" class="nav-link">Missão</a></li>
+            <li><a href="#time" class="nav-link">Time</a></li>
+            <li><a href="#campanhas" class="nav-link">Campanhas</a></li>
+            <li><a href="#podcasts" class="nav-link nav-cta">Podcasts</a></li>
+        </ul>
+    </nav>
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- HERO -->
+    <header class="hero" id="inicio">
+        <div class="hero-bg">
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+            <div class="hero-orb orb-3"></div>
+            <div class="hero-grain"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-label">Projeto SENAC · ODS 5 ONU</p>
+            <h1 class="hero-title">
+                <em>Igual</em>Cast
+            </h1>
+            <p class="hero-sub">Reflexões e Ações<br>pela Igualdade de Gênero</p>
+            <div class="hero-actions">
+                <a href="#podcasts" class="btn btn-primary">Ouça os Podcasts</a>
+                <a href="#missao" class="btn btn-ghost">Conheça o projeto</a>
             </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Rolar</span>
+            <div class="scroll-line"></div>
         </div>
     </header>
 
     <main>
-        <section id="oque-fazemos" class="section-fazemos" data-aos="fade-right">
-            <div class="container">
-                <div class="bubble-box">
-                    <h2>O que fazemos</h2>
-                    <p>
-                        O Projeto IgualCast, desenvolvido por alunos do SENAC, nasceu com o propósito de promover a conscientização sobre a violência doméstica e verbal contra as mulheres, alinhando-se ao ODS 5 - Igualdade de Gênero da ONU.
-                    </p>
-                    <p>
-                        Nosso objetivo é claro: incentivar mulheres a buscarem ajuda e não aceitarem qualquer tipo de agressão. Acreditamos na força do acolhimento, da informação e do diálogo para transformar realidades.
-                    </p>
-                </div>
-            </div>
-        </section>
 
-        <section id="significado-logo" class="section-significado" data-aos="fade-left">
+        <!-- MISSÃO -->
+        <section class="section-missao" id="missao">
             <div class="container">
-                <div class="content-wrapper-reverse logo-meaning-wrapper">
-                    <div class="image-box-significado">
-                        <img src="logo.png" alt="Logo com borboleta representando liberdade" width="200" height="auto" />
+                <div class="missao-grid">
+                    <div class="missao-text">
+                        <span class="section-tag">O que fazemos</span>
+                        <h2>Informação que<br><em>transforma vidas</em></h2>
+                        <p>O Projeto IgualCast nasceu com o propósito de promover a conscientização sobre a violência doméstica e verbal contra as mulheres, alinhando-se ao <strong>ODS 5 — Igualdade de Gênero</strong> da ONU.</p>
+                        <p>Acreditamos na força do acolhimento, da informação e do diálogo para transformar realidades e encorajar mulheres a buscarem ajuda e nunca aceitarem qualquer forma de agressão.</p>
                     </div>
-                    <div class="text-box-significado">
-                        <h2>O que significa nossa logo</h2>
-                        <p>
-                            A borboleta representa transformação, liberdade e renovação. Ela simboliza a jornada de superação das mulheres que lutam contra a violência e buscam uma vida mais justa e igualitária.
-                        </p>
+                    <div class="missao-visual">
+                        <div class="butterfly-card">
+                            <svg class="butterfly-svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <ellipse cx="75" cy="85" rx="62" ry="40" fill="url(#wing1)" opacity="0.8" transform="rotate(-25 75 85)"/>
+                                <ellipse cx="125" cy="85" rx="62" ry="40" fill="url(#wing2)" opacity="0.8" transform="rotate(25 125 85)"/>
+                                <ellipse cx="72" cy="118" rx="45" ry="28" fill="url(#wing3)" opacity="0.75" transform="rotate(20 72 118)"/>
+                                <ellipse cx="128" cy="118" rx="45" ry="28" fill="url(#wing4)" opacity="0.75" transform="rotate(-20 128 118)"/>
+                                <ellipse cx="100" cy="98" rx="7" ry="30" fill="#7c6b9e"/>
+                                <circle cx="100" cy="68" r="5" fill="#5d4f7c"/>
+                                <line x1="97" y1="65" x2="82" y2="52" stroke="#5d4f7c" stroke-width="2" stroke-linecap="round"/>
+                                <line x1="103" y1="65" x2="118" y2="52" stroke="#5d4f7c" stroke-width="2" stroke-linecap="round"/>
+                                <circle cx="81" cy="51" r="3" fill="#9b89c4"/>
+                                <circle cx="119" cy="51" r="3" fill="#9b89c4"/>
+                                <defs>
+                                    <linearGradient id="wing1" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#c3beef"/>
+                                        <stop offset="100%" stop-color="#9b89c4"/>
+                                    </linearGradient>
+                                    <linearGradient id="wing2" x1="1" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#cca9e8"/>
+                                        <stop offset="100%" stop-color="#9b89c4"/>
+                                    </linearGradient>
+                                    <linearGradient id="wing3" x1="0" y1="0" x2="1" y2="1">
+                                        <stop offset="0%" stop-color="#d6e6e7"/>
+                                        <stop offset="100%" stop-color="#8bb8c2"/>
+                                    </linearGradient>
+                                    <linearGradient id="wing4" x1="1" y1="0" x2="0" y2="1">
+                                        <stop offset="0%" stop-color="#c3beef"/>
+                                        <stop offset="100%" stop-color="#8bb8c2"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <p class="butterfly-caption">A borboleta representa <em>transformação, liberdade e renovação</em> — a jornada de superação de cada mulher.</p>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="quem-somos" class="section-quem-somos" data-aos="fade-up">
+        <!-- STATS -->
+        <section class="section-stats">
             <div class="container">
-                <h2>Nosso Time</h2>
-                <div class="team-list">
-                    <ul>
-                        <li>Bianca</li>
-                        <li>Bruno</li>
-                        <li>João Vicente</li>
-                        <li>Pedro</li>
-                        <li>Sabrina</li>
-                        <li>Thais</li>
-                    </ul>
+                <div class="stats-row">
+                    <div class="stat-item">
+                        <span class="stat-num">1 em 3</span>
+                        <span class="stat-label">mulheres sofre violência física ou sexual na vida</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">ODS 5</span>
+                        <span class="stat-label">meta global de igualdade de gênero da ONU</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-num">180°</span>
+                        <span class="stat-label">a informação e o diálogo podem mudar perspectivas</span>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <section id="campanhas" class="section-campanhas" data-aos="fade-left">
+        <!-- TIME -->
+        <section class="section-time" id="time">
             <div class="container">
-                <h2 data-aos="fade-down">Nossas Campanhas de Apoio</h2>
-                <p data-aos="fade-up">
-                    Realizamos campanhas para apoiar mulheres que sofrem violência doméstica e verbal através de:
-                </p>
-                <div class="campanhas-list">
-                    <div class="campanha-item" data-aos="flip-left" data-aos-delay="200">
+                <div class="section-header">
+                    <span class="section-tag">Quem somos</span>
+                    <h2>Nosso <em>Time</em></h2>
+                    <p>Alunos do SENAC unidos por uma causa que importa.</p>
+                </div>
+                <div class="time-grid">
+                    <div class="time-card">
+                        <div class="time-avatar">B</div>
+                        <span>Bianca</span>
+                    </div>
+                    <div class="time-card">
+                        <div class="time-avatar">Br</div>
+                        <span>Bruno</span>
+                    </div>
+                    <div class="time-card">
+                        <div class="time-avatar">JV</div>
+                        <span>João Vicente</span>
+                    </div>
+                    <div class="time-card">
+                        <div class="time-avatar">P</div>
+                        <span>Pedro</span>
+                    </div>
+                    <div class="time-card">
+                        <div class="time-avatar">S</div>
+                        <span>Sabrina</span>
+                    </div>
+                    <div class="time-card">
+                        <div class="time-avatar">T</div>
+                        <span>Thais</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CAMPANHAS -->
+        <section class="section-campanhas" id="campanhas">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Como atuamos</span>
+                    <h2>Nossas <em>Campanhas</em></h2>
+                    <p>Apoiamos mulheres que sofrem violência doméstica e verbal através de:</p>
+                </div>
+                <div class="campanhas-grid">
+                    <div class="campanha-card campanha-featured">
+                        <div class="campanha-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" fill="currentColor" opacity="0.12"/><path d="M24 14a10 10 0 0 1 10 10v4a10 10 0 0 1-20 0v-4a10 10 0 0 1 10-10z" stroke="currentColor" stroke-width="2"/><path d="M16 30c0 4.4 3.6 8 8 8s8-3.6 8-8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M24 36v4M20 40h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
                         <h3>Podcast</h3>
-                        <p>Discussões e entrevistas sobre temas relevantes à luta feminina.</p>
+                        <p>Discussões profundas e entrevistas sobre temas relevantes à luta feminina — disponíveis para todos.</p>
+                        <a href="#podcasts" class="campanha-link">Ouvir episódios →</a>
                     </div>
-                    <div class="campanha-item" data-aos="flip-right" data-aos-delay="400">
+                    <div class="campanha-card">
+                        <div class="campanha-icon">
+                            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="20" fill="currentColor" opacity="0.12"/><rect x="12" y="14" width="24" height="20" rx="3" stroke="currentColor" stroke-width="2"/><path d="M17 20h14M17 25h10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                        </div>
                         <h3>Panfleto</h3>
                         <p>Materiais informativos com dados e contatos de apoio para mulheres em situação de risco.</p>
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- PODCASTS -->
+        <section class="section-podcasts" id="podcasts">
+            <div class="podcast-hero">
+                <div class="podcast-hero-bg">
+                    <div class="podcast-orb p-orb-1"></div>
+                    <div class="podcast-orb p-orb-2"></div>
+                </div>
+                <div class="container">
+                    <span class="section-tag light">Nossos Episódios</span>
+                    <h2 class="podcast-title">IgualCast <em>Podcasts</em></h2>
+                    <p class="podcast-sub">Aprofunde-se em nossas discussões e entrevistas.</p>
+                </div>
+            </div>
+            <div class="podcast-episodes">
+                <div class="container">
+                    <p class="episodes-hint">Clique na capa para assistir</p>
+                    <div class="episodes-grid">
+                        <article class="episode-card">
+                            <a href="https://open.spotify.com/intl-pt" target="_blank" rel="noopener" class="episode-thumb">
+                                <div class="episode-thumb-inner">
+                                    <div class="episode-cover ep1">
+                                        <svg class="ep-logo" viewBox="0 0 120 60" fill="none">
+                                            <text x="60" y="40" font-family="serif" font-size="22" font-weight="bold" fill="#7c3f6e" text-anchor="middle">IGUALCAST</text>
+                                        </svg>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <div class="play-btn">
+                                            <svg viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="episode-num">Ep. 01</div>
+                            </a>
+                            <div class="episode-info">
+                                <h3>Assédio</h3>
+                                <p>Uma conversa direta sobre o que é assédio e como identificar situações de abuso no cotidiano.</p>
+                                <div class="episode-meta">
+                                    <span class="ep-tag">Educativo</span>
+                                </div>
+                            </div>
+                        </article>
+                        <article class="episode-card">
+                            <a href="https://open.spotify.com/intl-pt" target="_blank" rel="noopener" class="episode-thumb">
+                                <div class="episode-thumb-inner">
+                                    <div class="episode-cover ep2">
+                                        <svg class="ep-logo" viewBox="0 0 120 60" fill="none">
+                                            <text x="60" y="40" font-family="serif" font-size="22" font-weight="bold" fill="#7c3f6e" text-anchor="middle">IGUALCAST</text>
+                                        </svg>
+                                    </div>
+                                    <div class="play-overlay">
+                                        <div class="play-btn">
+                                            <svg viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="episode-num">Ep. 02</div>
+                            </a>
+                            <div class="episode-info">
+                                <h3>Desafios da Mulher no Mercado de Trabalho</h3>
+                                <p>Discutimos os principais obstáculos enfrentados por mulheres no ambiente profissional.</p>
+                                <div class="episode-meta">
+                                    <span class="ep-tag">Mercado</span>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
     </main>
 
+    <!-- FOOTER -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2025 IgualCast. Todos os direitos reservados.</p>
-            <p>Desenvolvido por alunos do SENAC - Projeto FalaIgual.</p>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#inicio" class="nav-logo footer-logo">
+                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none">
+                            <ellipse cx="10" cy="12" rx="8" ry="5" fill="currentColor" opacity="0.45" transform="rotate(-20 10 12)"/>
+                            <ellipse cx="18" cy="12" rx="8" ry="5" fill="currentColor" opacity="0.45" transform="rotate(20 18 12)"/>
+                            <ellipse cx="9" cy="17" rx="6" ry="4" fill="currentColor" opacity="0.6" transform="rotate(15 9 17)"/>
+                            <ellipse cx="19" cy="17" rx="6" ry="4" fill="currentColor" opacity="0.6" transform="rotate(-15 19 17)"/>
+                            <circle cx="14" cy="14" r="2" fill="currentColor"/>
+                        </svg>
+                        <span>IgualCast</span>
+                    </a>
+                    <p>Reflexões e Ações pela Igualdade de Gênero.</p>
+                </div>
+                <div class="footer-links">
+                    <strong>Navegação</strong>
+                    <a href="#missao">Missão</a>
+                    <a href="#time">Time</a>
+                    <a href="#campanhas">Campanhas</a>
+                    <a href="#podcasts">Podcasts</a>
+                </div>
+                <div class="footer-info">
+                    <strong>Sobre</strong>
+                    <p>Projeto desenvolvido por alunos do SENAC — Projeto FalaIgual.</p>
+                    <p>Alinhado ao ODS 5 da ONU.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 IgualCast · Todos os direitos reservados.</p>
+            </div>
         </div>
     </footer>
 
-
-    <div class="menu-overlay"></div>
-
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script>
-        AOS.init({ duration: 1000 });
-
-        // --- SCRIPT DO MENU HAMBURGER (Versão Limpa para HOME.HTML) ---
-        const menuToggle = document.querySelector('.menu-toggle');
-        const navMenu = document.querySelector('.nav-menu');
-        const menuOverlay = document.querySelector('.menu-overlay');
-        const navLinks = document.querySelectorAll('.nav-link');
-        const body = document.body; 
-
-        function openMenu() {
-            navMenu.classList.add('active');
-            menuToggle.classList.add('active');
-            menuOverlay.classList.add('active');
-            menuToggle.setAttribute('aria-expanded', 'true');
-            body.classList.add('menu-open'); 
-        }
-
-        function closeMenu() {
-            navMenu.classList.remove('active');
-            menuToggle.classList.remove('active');
-            menuOverlay.classList.remove('active');
-            menuToggle.setAttribute('aria-expanded', 'false');
-            body.classList.remove('menu-open'); 
-        }
-        
-        function toggleMenu() {
-            const isOpen = navMenu.classList.contains('active');
-            if (isOpen) {
-                closeMenu();
-            } else {
-                openMenu();
-            }
-        }
-
-        menuToggle.addEventListener('click', toggleMenu);
-        menuOverlay.addEventListener('click', closeMenu);
-
-        navLinks.forEach(link => {
-            link.addEventListener('click', closeMenu);
-        });
-
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && navMenu.classList.contains('active')) {
-                closeMenu();
-            }
-        });
-
-        window.addEventListener('resize', () => {
-            if (window.innerWidth > 768 && navMenu.classList.contains('active')) {
-                closeMenu();
-            }
-        });
-        // --- FIM SCRIPT DE MENU ---
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
